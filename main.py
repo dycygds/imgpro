@@ -19,6 +19,8 @@ from typing import Optional
 from pydantic import BaseModel
 
 import db
+from dotenv import load_dotenv
+load_dotenv()
 
 # ── Config ──────────────────────────────────────────────────────────────
 

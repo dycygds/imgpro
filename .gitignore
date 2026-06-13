@@ -29,3 +29,5 @@ Thumbs.db
 # Temp
 tmp/
 temp/
+
+.env
